@@ -1,0 +1,144 @@
+State,Year,TB_incidence_per_100k,TB_new_cases,TB_source,Population_thousand,Land_area_km2_2025,Population_density_persons_per_km2,Density_source_method
+Johor,2016,63.6,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,3651.8,19322.44,188.99,Calculated from DOSM population and 2025 state land area
+Johor,2017,59.7,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,3697.0,19322.44,191.33,Calculated from DOSM population and 2025 state land area
+Johor,2018,56.2,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,3749.4,19322.44,194.04,Calculated from DOSM population and 2025 state land area
+Johor,2019,57.4,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,3761.2,19322.44,194.65,Calculated from DOSM population and 2025 state land area
+Johor,2020,47.9,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,4009.7,19322.44,207.52,Calculated from DOSM population and 2025 state land area
+Johor,2021,46.3,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,4020.0,19322.44,210.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Johor,2022,46.9,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,4028.3,19322.44,210.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Johor,2023,47.9,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",4107.2,19322.44,214.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Johor,2024,46.1,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",4184.4,19322.44,218.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Johor,2025,51.12,2150.0,"KKM Epidemiology Bulletin Oct-Dec 2025, TB state table; new TB cases only",4204.1,19322.44,219.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Kedah,2016,60.5,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2119.7,9588.34,221.07,Calculated from DOSM population and 2025 state land area
+Kedah,2017,65.1,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2143.9,9588.34,223.59,Calculated from DOSM population and 2025 state land area
+Kedah,2018,60.6,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2163.0,9588.34,225.59,Calculated from DOSM population and 2025 state land area
+Kedah,2019,61.7,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2173.7,9588.34,226.7,Calculated from DOSM population and 2025 state land area
+Kedah,2020,56.5,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2131.4,9588.34,222.29,Calculated from DOSM population and 2025 state land area
+Kedah,2021,47.2,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2151.7,9588.34,227.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Kedah,2022,64.9,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2163.1,9588.34,227.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Kedah,2023,59.8,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",2189.3,9588.34,230.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Kedah,2024,58.4,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",2217.1,9588.34,233.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Kedah,2025,57.99,1292.0,"KKM Epidemiology Bulletin Oct-Dec 2025, TB state table; new TB cases only",2227.1,9588.34,234.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Kelantan,2016,69.8,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1796.7,15051.31,119.37,Calculated from DOSM population and 2025 state land area
+Kelantan,2017,70.4,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1829.0,15051.31,121.52,Calculated from DOSM population and 2025 state land area
+Kelantan,2018,62.2,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1860.5,15051.31,123.61,Calculated from DOSM population and 2025 state land area
+Kelantan,2019,60.2,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1883.8,15051.31,125.16,Calculated from DOSM population and 2025 state land area
+Kelantan,2020,56.2,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1792.5,15051.31,119.09,Calculated from DOSM population and 2025 state land area
+Kelantan,2021,42.3,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1812.3,15051.31,120.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Kelantan,2022,58.7,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1830.6,15051.31,122.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Kelantan,2023,61.6,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",1859.8,15051.31,124.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Kelantan,2024,54.5,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",1887.9,15051.31,126.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Kelantan,2025,52.52,1002.0,"KKM Epidemiology Bulletin Oct-Dec 2025, TB state table; new TB cases only",1906.9,15051.31,127.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Melaka,2016,63.3,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,901.1,1691.13,532.84,Calculated from DOSM population and 2025 state land area
+Melaka,2017,69.3,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,913.1,1691.13,539.93,Calculated from DOSM population and 2025 state land area
+Melaka,2018,66.6,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,922.4,1691.13,545.43,Calculated from DOSM population and 2025 state land area
+Melaka,2019,65.3,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,928.4,1691.13,548.98,Calculated from DOSM population and 2025 state land area
+Melaka,2020,56.3,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,998.4,1691.13,590.37,Calculated from DOSM population and 2025 state land area
+Melaka,2021,49.6,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1004.5,1691.13,586.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Melaka,2022,50.5,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1008.6,1691.13,575.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Melaka,2023,54.8,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",1028.3,1691.13,586.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Melaka,2024,50.6,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",1046.7,1691.13,596.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Melaka,2025,42.09,443.0,"KKM Epidemiology Bulletin Oct-Dec 2025, TB state table; new TB cases only",1052.0,1691.13,600.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Negeri Sembilan,2016,58.3,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1099.3,6667.91,164.86,Calculated from DOSM population and 2025 state land area
+Negeri Sembilan,2017,55.9,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1114.0,6667.91,167.07,Calculated from DOSM population and 2025 state land area
+Negeri Sembilan,2018,51.8,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1122.9,6667.91,168.4,Calculated from DOSM population and 2025 state land area
+Negeri Sembilan,2019,58.2,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1126.2,6667.91,168.9,Calculated from DOSM population and 2025 state land area
+Negeri Sembilan,2020,50.6,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1200.0,6667.91,179.97,Calculated from DOSM population and 2025 state land area
+Negeri Sembilan,2021,46.8,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1204.2,6667.91,181.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Negeri Sembilan,2022,49.3,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1207.9,6667.91,180.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Negeri Sembilan,2023,49.0,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",1224.9,6667.91,183.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Negeri Sembilan,2024,50.2,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",1239.5,6667.91,185.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Negeri Sembilan,2025,46.6,580.0,"KKM Epidemiology Bulletin Oct-Dec 2025, TB state table; new TB cases only",1243.9,6667.91,185.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Pahang,2016,57.5,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1626.7,36005.95,45.18,Calculated from DOSM population and 2025 state land area
+Pahang,2017,55.7,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1647.0,36005.95,45.74,Calculated from DOSM population and 2025 state land area
+Pahang,2018,55.2,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1664.7,36005.95,46.23,Calculated from DOSM population and 2025 state land area
+Pahang,2019,57.8,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1671.4,36005.95,46.42,Calculated from DOSM population and 2025 state land area
+Pahang,2020,55.5,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1591.3,36005.95,44.2,Calculated from DOSM population and 2025 state land area
+Pahang,2021,46.1,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1601.5,36005.95,45.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Pahang,2022,53.7,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1614.3,36005.95,45.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Pahang,2023,52.8,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",1643.2,36005.95,45.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Pahang,2024,55.3,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",1667.7,36005.95,46.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Pahang,2025,51.54,865.0,"KKM Epidemiology Bulletin Oct-Dec 2025, TB state table; new TB cases only",1676.8,36005.95,46.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Perak,2016,67.1,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2482.1,21226.1,116.94,Calculated from DOSM population and 2025 state land area
+Perak,2017,66.8,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2493.2,21226.1,117.46,Calculated from DOSM population and 2025 state land area
+Perak,2018,60.2,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2503.5,21226.1,117.94,Calculated from DOSM population and 2025 state land area
+Perak,2019,61.3,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2508.8,21226.1,118.19,Calculated from DOSM population and 2025 state land area
+Perak,2020,57.0,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2496.0,21226.1,117.59,Calculated from DOSM population and 2025 state land area
+Perak,2021,48.1,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2515.8,21226.1,119.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Perak,2022,51.7,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2514.4,21226.1,119.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Perak,2023,53.4,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",2541.2,21226.1,120.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Perak,2024,50.7,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",2569.4,21226.1,122.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Perak,2025,49.13,1265.0,"KKM Epidemiology Bulletin Oct-Dec 2025, TB state table; new TB cases only",2573.8,21226.1,122.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Perlis,2016,53.0,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,251.0,862.94,290.87,Calculated from DOSM population and 2025 state land area
+Perlis,2017,51.5,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,252.0,862.94,292.02,Calculated from DOSM population and 2025 state land area
+Perlis,2018,51.7,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,253.5,862.94,293.76,Calculated from DOSM population and 2025 state land area
+Perlis,2019,60.5,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,254.0,862.94,294.34,Calculated from DOSM population and 2025 state land area
+Perlis,2020,48.0,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,284.9,862.94,330.15,Calculated from DOSM population and 2025 state land area
+Perlis,2021,38.9,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,287.6,862.94,350.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Perlis,2022,48.7,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,289.8,862.94,355.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Perlis,2023,55.0,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",293.1,862.94,359.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Perlis,2024,44.5,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",296.8,862.94,364.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Perlis,2025,51.38,153.0,"KKM Epidemiology Bulletin Oct-Dec 2025, TB state table; new TB cases only",297.0,862.94,365.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Pulau Pinang,2016,80.6,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1717.7,1157.67,1483.76,Calculated from DOSM population and 2025 state land area
+Pulau Pinang,2017,77.1,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1744.1,1157.67,1506.56,Calculated from DOSM population and 2025 state land area
+Pulau Pinang,2018,69.5,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1762.8,1157.67,1522.71,Calculated from DOSM population and 2025 state land area
+Pulau Pinang,2019,82.4,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1768.8,1157.67,1527.9,Calculated from DOSM population and 2025 state land area
+Pulau Pinang,2020,79.6,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1740.4,1157.67,1503.36,Calculated from DOSM population and 2025 state land area
+Pulau Pinang,2021,63.2,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1740.0,1157.67,1658.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Pulau Pinang,2022,68.9,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1740.9,1157.67,1689.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Pulau Pinang,2023,73.5,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",1772.6,1157.67,1719.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Pulau Pinang,2024,71.3,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",1800.5,1157.67,1746.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Pulau Pinang,2025,71.7,1293.0,"KKM Epidemiology Bulletin Oct-Dec 2025, TB state table; new TB cases only",1804.3,1157.67,1749.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Sabah,2016,129.9,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,3802.8,74106.25,51.32,Calculated from DOSM population and 2025 state land area
+Sabah,2017,132.5,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,3855.9,74106.25,52.03,Calculated from DOSM population and 2025 state land area
+Sabah,2018,127.8,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,3898.4,74106.25,52.61,Calculated from DOSM population and 2025 state land area
+Sabah,2019,134.2,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,3904.4,74106.25,52.69,Calculated from DOSM population and 2025 state land area
+Sabah,2020,114.1,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,3418.8,74106.25,46.13,Calculated from DOSM population and 2025 state land area
+Sabah,2021,110.2,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,3412.6,74106.25,46.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Sabah,2022,165.1,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,3414.9,74106.25,46.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Sabah,2023,160.3,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",3596.7,74106.25,49.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Sabah,2024,159.9,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",3742.0,74106.25,50.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Sabah,2025,171.4,6444.0,"KKM Epidemiology Bulletin Oct-Dec 2025, TB state table; new TB cases only",3754.5,74106.25,51.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Sarawak,2016,104.2,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2738.7,124171.2,22.06,Calculated from DOSM population and 2025 state land area
+Sarawak,2017,100.3,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2766.3,124171.2,22.28,Calculated from DOSM population and 2025 state land area
+Sarawak,2018,110.4,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2791.7,124171.2,22.48,Calculated from DOSM population and 2025 state land area
+Sarawak,2019,108.7,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2806.0,124171.2,22.6,Calculated from DOSM population and 2025 state land area
+Sarawak,2020,92.2,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2453.7,124171.2,19.76,Calculated from DOSM population and 2025 state land area
+Sarawak,2021,75.6,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2465.6,124171.2,20.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Sarawak,2022,117.0,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,2473.5,124171.2,20.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Sarawak,2023,124.0,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",2502.3,124171.2,20.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Sarawak,2024,129.1,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",2517.5,124171.2,20.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Sarawak,2025,121.95,3085.0,"KKM Epidemiology Bulletin Oct-Dec 2025, TB state table; new TB cases only",2528.9,124171.2,20.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Selangor,2016,78.3,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,6291.5,8337.2,754.63,Calculated from DOSM population and 2025 state land area
+Selangor,2017,76.8,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,6380.7,8337.2,765.33,Calculated from DOSM population and 2025 state land area
+Selangor,2018,77.9,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,6475.0,8337.2,776.64,Calculated from DOSM population and 2025 state land area
+Selangor,2019,79.8,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,6506.1,8337.2,780.37,Calculated from DOSM population and 2025 state land area
+Selangor,2020,74.8,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,6994.4,8337.2,838.94,Calculated from DOSM population and 2025 state land area
+Selangor,2021,66.2,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,7014.7,8337.2,883.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Selangor,2022,74.4,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,7050.3,8337.2,888.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Selangor,2023,75.1,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",7209.7,8337.2,908.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Selangor,2024,71.6,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",7362.7,8337.2,927.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Selangor,2025,74.0,5481.0,"KKM Epidemiology Bulletin Oct-Dec 2025, TB state table; new TB cases only",7408.7,8337.2,933.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Terengganu,2016,65.0,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1183.4,12983.63,91.15,Calculated from DOSM population and 2025 state land area
+Terengganu,2017,63.1,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1208.0,12983.63,93.04,Calculated from DOSM population and 2025 state land area
+Terengganu,2018,62.4,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1228.3,12983.63,94.6,Calculated from DOSM population and 2025 state land area
+Terengganu,2019,57.6,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1244.5,12983.63,95.85,Calculated from DOSM population and 2025 state land area
+Terengganu,2020,44.4,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1149.4,12983.63,88.53,Calculated from DOSM population and 2025 state land area
+Terengganu,2021,36.1,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1170.7,12983.63,90.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Terengganu,2022,51.5,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,1186.6,12983.63,92.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Terengganu,2023,55.8,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",1210.0,12983.63,93.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Terengganu,2024,50.4,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",1231.5,12983.63,95.0,"Published DOSM density, Compendium 2025 Table 5.2"
+Terengganu,2025,48.52,605.0,"KKM Epidemiology Bulletin Oct-Dec 2025, TB state table; new TB cases only",1245.8,12983.63,96.0,"Published DOSM density, Compendium 2025 Table 5.2"
+W.P. Kuala Lumpur,2023,85.7,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6; includes W.P. Putrajaya",,,8264.0,"Published DOSM Compendium of Environment Statistics 2025, Table 5.2"
+W.P. Kuala Lumpur,2024,86.3,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6; includes W.P. Putrajaya",,,8518.0,"Published DOSM Compendium of Environment Statistics 2025, Table 5.2"
+W.P. Kuala Lumpur,2025,89.25,1959.0,KKM Epidemiology Bulletin Oct-Dec 2025; WPKL; verify territorial grouping,,,8546.0,"Published DOSM Compendium of Environment Statistics 2025, Table 5.2"
+W.P. Labuan,2016,136.0,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,96.8,115.8,835.92,Calculated from DOSM population and 2025 state land area
+W.P. Labuan,2017,138.4,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,97.6,115.8,842.83,Calculated from DOSM population and 2025 state land area
+W.P. Labuan,2018,122.5,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,99.0,115.8,854.92,Calculated from DOSM population and 2025 state land area
+W.P. Labuan,2019,96.7,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,99.3,115.8,857.51,Calculated from DOSM population and 2025 state land area
+W.P. Labuan,2020,105.7,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,95.1,115.8,821.24,Calculated from DOSM population and 2025 state land area
+W.P. Labuan,2021,90.0,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,96.0,115.8,1048.0,"Published DOSM density, Compendium 2025 Table 5.2"
+W.P. Labuan,2022,120.9,,Original user-supplied DOSM SDG 3.3.2 file; retain pending source-by-source reconciliation,96.9,115.8,1057.0,"Published DOSM density, Compendium 2025 Table 5.2"
+W.P. Labuan,2023,112.6,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",99.0,115.8,1297.0,"Published DOSM density, Compendium 2025 Table 5.2"
+W.P. Labuan,2024,117.1,,"DOSM SDG Indicators Malaysia, Indicator 3.3.2, Table 3.6 (2023-2024)",100.8,115.8,1100.0,"Published DOSM density, Compendium 2025 Table 5.2"
+W.P. Labuan,2025,126.86,128.0,"KKM Epidemiology Bulletin Oct-Dec 2025, TB state table; new TB cases only",100.9,115.8,1102.0,"Published DOSM density, Compendium 2025 Table 5.2"
